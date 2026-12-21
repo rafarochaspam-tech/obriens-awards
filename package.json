@@ -1,0 +1,10 @@
+{
+  "name": "obriens-awards",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The O'Briens Awards: anonymous two-round voting with a live envelope ceremony.",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.4"
+  }
+}
